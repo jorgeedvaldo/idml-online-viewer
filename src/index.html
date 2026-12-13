@@ -1,0 +1,17 @@
+<!doctype html><html lang="pt"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src data: blob:; font-src data: blob:">
+<title>Prova • Leitor IDML</title>
+<link rel="stylesheet" href="estilos.css">
+<header><strong>Prova<span style="color:#d46a38">.</span></strong> Leitor IDML <small>● Processamento local</small><button id="openBtn">Abrir IDML</button></header>
+<input hidden type="file" id="file" accept=".idml">
+<input hidden type="file" id="res" multiple accept=".otf,.ttf,.pdf,.png,.jpg,.jpeg,.gif,.webp,.svg">
+<div id="intro"><small>PRÉ-VISUALIZAÇÃO EDITORIAL</small><h1>Veja o seu documento IDML</h1><p>Páginas, caixas de texto encadeadas, colunas, páginas-mestre, tabelas e imagens, compostas directamente no navegador.</p>
+<div id="zone"><svg width="82" height="90" viewBox="0 0 82 90" fill="none" stroke="#15584f" stroke-width="2"><rect x="10" y="12" width="49" height="62" rx="3" fill="#d5e8e1" transform="rotate(-10 35 43)"/><rect x="24" y="10" width="48" height="65" rx="3" fill="white"/><path d="M32 23h32M32 30h21M32 40h32v24H32zM32 48h32M32 56h32M44 40v24"/></svg>
+<h3>Arraste um ficheiro .idml para aqui</h3><button id="choose" class="primary">Seleccionar ficheiro</button></div><small>Até 80 MB · O ficheiro permanece no seu dispositivo. Pode arrastar também as fontes (.otf, .ttf) e os ficheiros ligados (PDF, JPG, PNG, SVG).</small></div>
+<p id="status" role="status"></p>
+<div id="viewer" hidden><nav><button id="prev" title="Página anterior">‹</button><select id="pageSel" aria-label="Página"></select><button id="next" title="Página seguinte">›</button><input id="find" type="search" placeholder="Localizar texto" aria-label="Localizar texto" title="Enter: seguinte · Shift+Enter: anterior"><small id="hits"></small><select id="zoom" aria-label="Ampliação"><option value="0">Ajustar</option><option>50%</option><option>75%</option><option>100%</option><option>125%</option><option>150%</option><option>200%</option></select><label><input id="guide" type="checkbox"> Guias</label><button id="resBtn" title="Adicionar fontes (.otf, .ttf) e ficheiros ligados (PDF, JPG, PNG, SVG)">Fontes e ligações</button><button id="printBtn">Imprimir</button></nav><div id="meta"></div><main><div id="pages"></div></main></div>
+<div id="printBox"></div>
+<footer>Composição aproximada · Sem contorno de texto (text wrap), estilos GREP ou aninhados, nem efeitos. As fontes e os ficheiros ligados dependem dos ficheiros disponíveis. PDF desenhados com pdf.js (Mozilla, Apache-2.0).</footer>
+<script src="vendor/pdf.worker.min.js"></script>
+<script src="vendor/pdf.min.js"></script>
+<script src="leitor.js"></script></html>
