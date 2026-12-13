@@ -1,0 +1,32 @@
+*{box-sizing:border-box}body{margin:0;background:#e9ebe7;color:#202e30;font:15px system-ui}header,nav,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{padding:18px 5%;background:white;border-bottom:1px solid #ddd}header strong{font:bold 29px Georgia;letter-spacing:-1px}small{color:#556761}header small{margin-left:auto}
+button,select,input{font:inherit;padding:9px 13px;background:white;border:1px solid #ced7d4;border-radius:7px;max-width:100%;color:inherit}button{cursor:pointer}button:hover{border-color:#148072}button:disabled{opacity:.45;cursor:default}.primary{background:#12584e;color:white;padding:13px 23px;font-weight:600}
+#intro{text-align:center;margin:9vh auto;width:min(720px,93%)}h1{font:normal clamp(34px,5vw,55px) Georgia;margin:18px auto}#intro p{line-height:1.6;color:#516360}#zone{background:white;border:1.5px dashed #8ca9a0;border-radius:16px;padding:40px 12px;margin:32px auto 18px}body.drag #zone{background:#daf4eb}#zone svg{display:block;margin:auto}#status{text-align:center;color:#a14321;overflow-wrap:anywhere;margin:10px}
+nav{position:sticky;top:0;z-index:5;background:white;padding:10px 3%;justify-content:center;font-size:14px;border-bottom:1px solid #dde2df}#pageSel{min-width:120px}#find{width:170px}#hits{min-width:70px}
+#meta{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;font-size:13px;margin:10px 4%;color:#3e5550}#meta .bad{color:#b33a12;font-weight:600}
+main{overflow-x:auto}#pages{display:flex;flex-direction:column;align-items:center;gap:30px;padding:20px 20px 48px;width:max-content;min-width:100%}
+footer{justify-content:center;padding:12px 4%;font-size:13px;color:#566861}[hidden]{display:none!important}
+/* composição */
+figure.sp{margin:0}figure.sp figcaption{text-align:center;font-size:12px;color:#5d6f6a;margin-top:6px}
+.spread{position:relative;overflow:hidden;flex:none}
+.it{position:absolute;left:0;top:0;transform-origin:0 0}
+.page{position:absolute;background:#fff;box-shadow:0 1px 8px #142e3033}
+.shape{position:absolute;overflow:visible}
+.clip{position:absolute;overflow:hidden}
+.clip img{position:absolute;max-width:none}.clip img.pdfpending{background:#eef1ef;outline:.5pt dashed #9aa7a3}.clip img.pdffail{background:#fbe9e4;outline:.5pt solid #c0502e}
+.missing{position:absolute;background:#eef1ef;outline:.5pt solid #9aa7a3;overflow:hidden;font:9px system-ui;color:#5d6f6a}.missing svg{position:absolute;inset:0;width:100%;height:100%}.missing span{position:absolute;left:4px;top:3px;right:4px;background:#eef1efcc}
+.frame{position:absolute}
+.inner{position:absolute;display:flex;color:#000;font:12pt/1.2 "Minion Pro",Georgia,serif;font-kerning:normal;text-rendering:optimizeLegibility}
+.col{flex:1 1 0;min-width:0;display:flex;flex-direction:column}.flow{flex:1 1 0;min-height:0;overflow:visible}.wrap{pointer-events:none}
+.edge{position:absolute;display:none;outline:.5pt solid #5a8deecc}.show-guides .edge{display:block}
+.pshade{position:absolute;z-index:-1;pointer-events:none}
+.notes{flex:none}.notes:empty{display:none}.notes .sep{width:72pt;border-top:.5pt solid #000;margin:6pt 0 3pt}
+.para{position:relative;z-index:0;white-space:pre-wrap;overflow-wrap:normal;orphans:1;widows:1;margin:0}
+.tab{display:inline-block;white-space:pre;text-indent:0}.tab.lead{overflow:hidden;vertical-align:top;text-align:right}
+.tblw table{border-collapse:collapse;table-layout:fixed}.tblw td{text-box:trim-both text alphabetic}.tblw td .para{text-box:trim-both text alphabetic}.tblw .rot{display:block;white-space:normal}.tblw td.abs{position:relative}.tblw .cb{position:absolute;display:flex;flex-direction:column}.tblw .cb.clipcb{overflow:hidden}
+.oversetmark{position:absolute;right:-4pt;bottom:-4pt;width:9pt;height:9pt;background:#fff;border:1pt solid #e0201b;color:#e0201b;font:bold 9pt/7pt Arial,sans-serif;text-align:center;z-index:2}
+.guides-layer{display:none;pointer-events:none}.show-guides .guides-layer{display:block}
+.show-guides .frame{outline:.5pt solid #5a8deecc}.show-guides .col+.col{box-shadow:-.5pt 0 0 #5a8dee66}
+.mg{position:absolute;outline:.6pt solid #d53fd1}.cg{position:absolute;border-left:.6pt solid #8c5cf6}.rg{position:absolute;outline:.6pt solid #2fb6f0}
+::highlight(find){background-color:#ffe07a}::highlight(cur){background-color:#ff9f43}
+#printBox{display:none}
+@media print{body{background:#fff}header,nav,footer,#meta,#status,#intro,#viewer{display:none!important}#printBox{display:block}.sheet{position:relative;overflow:hidden;break-after:page}.page{box-shadow:none}.guides-layer,.oversetmark,.edge{display:none!important}.frame{outline:none!important}}
